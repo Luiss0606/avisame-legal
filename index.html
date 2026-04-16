@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avísame 2026 — Política de Privacidad y Avisos Legales</title>
+  <meta name="description" content="Política de privacidad y aviso legal de la aplicación Avísame 2026">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1a1b1f;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #007aff;
+      --card: #f9fafb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --text: #f5f5f7;
+        --muted: #9ca3af;
+        --border: #2a2d33;
+        --accent: #60a5fa;
+        --card: #1a1b1f;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 40px;
+    }
+    h1 { font-size: 2rem; margin: 0 0 8px; font-weight: 800; letter-spacing: -0.02em; }
+    h2 { font-size: 1.35rem; margin: 40px 0 12px; font-weight: 700; letter-spacing: -0.01em; }
+    h3 { font-size: 1.05rem; margin: 24px 0 8px; font-weight: 600; }
+    p { margin: 0 0 14px; color: var(--text); }
+    .subtitle { color: var(--muted); margin: 0; font-size: 0.95rem; }
+    .meta { color: var(--muted); font-size: 0.85rem; margin-top: 8px; }
+    ul { padding-left: 20px; margin: 0 0 14px; }
+    li { margin-bottom: 6px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 20px;
+      font-size: 0.92rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    th { font-weight: 600; color: var(--muted); font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 20px 0;
+    }
+    .card p:last-child { margin-bottom: 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      background: var(--card);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+      font-family: 'SF Mono', Menlo, Monaco, Consolas, monospace;
+    }
+    .nav {
+      display: flex;
+      gap: 24px;
+      margin-top: 20px;
+      font-size: 0.9rem;
+    }
+    .nav a { color: var(--muted); }
+    footer {
+      margin-top: 60px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Avísame 2026</h1>
+      <p class="subtitle">Política de Privacidad y Aviso Legal</p>
+      <p class="meta">Última actualización: 16 de abril de 2026</p>
+      <nav class="nav">
+        <a href="#privacidad">Política de Privacidad</a>
+        <a href="#aviso">Aviso Legal</a>
+      </nav>
+    </header>
+
+    <section id="privacidad">
+      <h2>Política de Privacidad</h2>
+
+      <div class="card">
+        <p><strong>Resumen:</strong> Avísame 2026 <strong>no recopila, almacena ni comparte datos personales</strong>. No requiere cuenta, no tiene publicidad, no usa rastreadores y las notificaciones son generadas localmente en tu dispositivo.</p>
+      </div>
+
+      <h3>Información que recopilamos</h3>
+      <p><strong>Ninguna información personal.</strong> La app:</p>
+      <ul>
+        <li>No requiere registro ni cuenta de usuario.</li>
+        <li>No accede a contactos, ubicación, cámara, micrófono ni almacenamiento personal.</li>
+        <li>No utiliza rastreadores, publicidad ni analítica de terceros.</li>
+      </ul>
+
+      <h3>Datos que consulta la app</h3>
+      <p>La app realiza peticiones HTTP a un servidor público de resultados electorales para obtener:</p>
+      <ul>
+        <li>Nombres de candidatos y agrupaciones políticas</li>
+        <li>Porcentajes de votos y número de actas contabilizadas</li>
+        <li>Fotografías de candidatos (solo cuando el usuario las habilita)</li>
+      </ul>
+      <p>Estas peticiones son idénticas a las que haría cualquier navegador web al visitar la página pública del servidor de resultados. No se envía información del usuario en estas peticiones.</p>
+
+      <h3>Almacenamiento local</h3>
+      <p>La app guarda localmente en tu dispositivo el último estado conocido de los resultados (top 3 de candidatos y sus porcentajes) para poder detectar cambios y enviarte notificaciones. Este dato:</p>
+      <ul>
+        <li>Se almacena únicamente en tu dispositivo.</li>
+        <li>No se envía a ningún servidor.</li>
+        <li>Se elimina al desinstalar la app.</li>
+      </ul>
+
+      <h3>Notificaciones</h3>
+      <p>La app envía <strong>notificaciones locales</strong> (generadas en tu propio dispositivo, no push remotas) cuando detecta un cambio de posición entre los tres primeros candidatos. Estas notificaciones:</p>
+      <ul>
+        <li>Pueden desactivarse desde la configuración del sistema operativo en cualquier momento.</li>
+        <li>No dependen de ningún servicio externo de notificaciones push.</li>
+      </ul>
+
+      <h3>Permisos solicitados</h3>
+      <table>
+        <thead>
+          <tr><th>Permiso</th><th>Razón</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>INTERNET</code></td><td>Consultar los resultados electorales</td></tr>
+          <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Reanudar el monitoreo en background después de reiniciar el dispositivo</td></tr>
+          <tr><td><code>POST_NOTIFICATIONS</code> (Android 13+)</td><td>Mostrar notificaciones locales</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Menores de edad</h3>
+      <p>La app no está dirigida a menores de 13 años y no recopila información de ellos.</p>
+
+      <h3>Terceros</h3>
+      <p>La app consume datos públicos de un servidor de resultados electorales. La app <strong>no está afiliada, asociada, patrocinada ni respaldada</strong> por ninguna autoridad electoral ni entidad gubernamental. Las marcas, nombres y fotografías de candidatos y agrupaciones políticas pertenecen a sus respectivos titulares.</p>
+
+      <h3>Cambios a esta política</h3>
+      <p>Cualquier cambio material a esta política será comunicado en esta misma página. La fecha de "Última actualización" al inicio refleja cuándo se realizó el último cambio.</p>
+
+      <h3>Contacto</h3>
+      <p>Para consultas sobre esta política, escríbenos a:</p>
+      <ul>
+        <li>Email: <a href="mailto:avisame2026@gmail.com">avisame2026@gmail.com</a></li>
+      </ul>
+    </section>
+
+    <section id="aviso">
+      <h2>Aviso Legal</h2>
+      <div class="card">
+        <p><strong>Avísame 2026 es una aplicación independiente creada con fines informativos.</strong></p>
+        <ul>
+          <li><strong>No es una aplicación oficial</strong> de ninguna autoridad electoral, entidad gubernamental, partido político ni medio de comunicación.</li>
+          <li><strong>No está afiliada, patrocinada ni respaldada</strong> por ninguno de los anteriores.</li>
+          <li>Los datos que muestra la app provienen de un <strong>servidor público de resultados electorales</strong> y se presentan tal cual están disponibles públicamente.</li>
+          <li>Los <strong>nombres, logos y fotografías</strong> de candidatos y agrupaciones políticas pertenecen a sus respectivos titulares y se muestran únicamente con fines informativos.</li>
+          <li>La app <strong>no altera, interpreta ni edita</strong> los datos consultados. Si detectas una inconsistencia, verifica con la fuente oficial correspondiente.</li>
+          <li>El desarrollador <strong>no garantiza la exactitud, disponibilidad ni actualidad</strong> de la información mostrada.</li>
+          <li>El uso de la app es bajo tu propio criterio y responsabilidad.</li>
+        </ul>
+        <p>Si eres titular de algún derecho sobre el contenido mostrado y consideras que su uso es inadecuado, contáctanos para resolverlo de inmediato.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Avísame 2026 · Aplicación independiente</p>
+    </footer>
+  </div>
+</body>
+</html>
